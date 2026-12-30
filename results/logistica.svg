@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<rect width="100%" height="100%" fill="#171219"/>
+<text x="36" y="42" fill="#f5f0e8" font-size="1"></text>
+<text x="36" y="42" fill="#f5f0e8" font-size="19" font-weight="700">Atraso por estado de destino</text>
+<text x="36" y="86" fill="#cfc8bd" font-size="14">PA</text>
+<rect x="122" y="70" width="157" height="24" rx="6" fill="#ff7a1a"/>
+<text x="287" y="87" fill="#f5f0e8" font-size="14" font-weight="700">11.21%</text>
+<text x="36" y="142" fill="#cfc8bd" font-size="14">RJ</text>
+<rect x="122" y="126" width="170" height="24" rx="6" fill="#ff7a1a"/>
+<text x="300" y="143" fill="#f5f0e8" font-size="14" font-weight="700">12.11%</text>
+<text x="36" y="198" fill="#cfc8bd" font-size="14">BA</text>
+<rect x="122" y="182" width="170" height="24" rx="6" fill="#ff7a1a"/>
+<text x="300" y="199" fill="#f5f0e8" font-size="14" font-weight="700">12.16%</text>
+<text x="36" y="254" fill="#cfc8bd" font-size="14">CE</text>
+<rect x="122" y="238" width="193" height="24" rx="6" fill="#ff7a1a"/>
+<text x="323" y="255" fill="#f5f0e8" font-size="14" font-weight="700">13.76%</text>
+<text x="36" y="310" fill="#cfc8bd" font-size="14">PI</text>
+<rect x="122" y="294" width="194" height="24" rx="6" fill="#ff7a1a"/>
+<text x="324" y="311" fill="#f5f0e8" font-size="14" font-weight="700">13.87%</text>
+<text x="36" y="366" fill="#cfc8bd" font-size="14">SE</text>
+<rect x="122" y="350" width="213" height="24" rx="6" fill="#ff7a1a"/>
+<text x="343" y="367" fill="#f5f0e8" font-size="14" font-weight="700">15.22%</text>
+<text x="36" y="422" fill="#cfc8bd" font-size="14">MA</text>
+<rect x="122" y="406" width="244" height="24" rx="6" fill="#ff7a1a"/>
+<text x="374" y="423" fill="#f5f0e8" font-size="14" font-weight="700">17.43%</text>
+<text x="36" y="478" fill="#cfc8bd" font-size="14">AL</text>
+<rect x="122" y="462" width="300" height="24" rx="6" fill="#ff7a1a"/>
+<text x="430" y="479" fill="#f5f0e8" font-size="14" font-weight="700">21.41%</text>
+<text x="520" y="42" fill="#f5f0e8" font-size="19" font-weight="700">Rotas com mais atraso (≥300 pedidos)</text>
+<text x="520" y="86" fill="#cfc8bd" font-size="14">SP→MS</text>
+<rect x="606" y="70" width="197" height="24" rx="6" fill="#ff7a1a"/>
+<text x="811" y="87" fill="#f5f0e8" font-size="14" font-weight="700">12.39%</text>
+<text x="520" y="142" fill="#cfc8bd" font-size="14">SP→BA</text>
+<rect x="606" y="126" width="204" height="24" rx="6" fill="#ff7a1a"/>
+<text x="818" y="143" fill="#f5f0e8" font-size="14" font-weight="700">12.87%</text>
+<text x="520" y="198" fill="#cfc8bd" font-size="14">SP→CE</text>
+<rect x="606" y="182" width="218" height="24" rx="6" fill="#ff7a1a"/>
+<text x="832" y="199" fill="#f5f0e8" font-size="14" font-weight="700">13.73%</text>
+<text x="520" y="254" fill="#cfc8bd" font-size="14">SP→RJ</text>
+<rect x="606" y="238" width="224" height="24" rx="6" fill="#ff7a1a"/>
+<text x="838" y="255" fill="#f5f0e8" font-size="14" font-weight="700">14.13%</text>
+<text x="520" y="310" fill="#cfc8bd" font-size="14">SP→PI</text>
+<rect x="606" y="294" width="260" height="24" rx="6" fill="#ff7a1a"/>
+<text x="874" y="311" fill="#f5f0e8" font-size="14" font-weight="700">16.41%</text>
+<text x="520" y="366" fill="#cfc8bd" font-size="14">SP→MA</text>
+<rect x="606" y="350" width="300" height="24" rx="6" fill="#ff7a1a"/>
+<text x="914" y="367" fill="#f5f0e8" font-size="14" font-weight="700">18.90%</text>
+<text x="36" y="535" fill="#8f867c" font-size="13">Olist 2016–2018 · atraso = entrega depois do dia prometido · oguro</text></svg>
